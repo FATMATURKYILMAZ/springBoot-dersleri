@@ -1,0 +1,18 @@
+# Java / Spring Boot
+target/
+build/
+*.class
+*.jar
+*.war
+
+# Maven Wrapper
+.mvn/wrapper/maven-wrapper.jar
+
+# IDE / Editor
+.idea/
+*.iml
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
